@@ -1,0 +1,31 @@
+{
+  "$schema": "https://raw.githubusercontent.com/chirag127/project-pages/main/schema/site.config.schema.json",
+  "site": {
+    "title": "data",
+    "description": "Project site for the data repository. The repository is a placeholder and holds no data files yet.",
+    "url": "https://data-esg.pages.dev",
+    "repoUrl": "https://github.com/chirag127/data"
+  },
+  "projects": [
+    {
+      "slug": "data",
+      "name": "data",
+      "type": "data",
+      "repoUrl": "https://github.com/chirag127/data",
+      "summary": "A placeholder repository for a future data store. It holds no code, data files or lists yet.",
+      "details": {
+        "stats": [{ "label": "Data files", "value": "0" }, { "label": "Lists", "value": "0" }]
+      },
+      "legal": {
+        "lastUpdated": "2026-12-09",
+        "contact": "https://github.com/chirag127/data/issues",
+        "dataCollected": [],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "The repository holds no code or data files, so it collects and keeps no data about you.",
+        "permissions": [],
+        "notes": "The repository has no code, scripts or data files yet. This policy will be updated when data is added."
+      }
+    }
+  ]
+}
