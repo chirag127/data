@@ -16,5 +16,7 @@ Repository-local durable knowledge lives in this plain Markdown bundle.
 
 ## Topics
 
-- [architecture](architecture.md): current contents and layout.
-- [commands](commands.md): the only useful commands today.
+- [architecture](architecture.md): current contents, layout and project site.
+- [commands](commands.md): status, site config check and site deploy.
+
+Agent rules and commands summary: `../AGENTS.md`.

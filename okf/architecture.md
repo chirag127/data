@@ -1,14 +1,19 @@
 ---
 type: Architecture
-description: The data repository is an empty placeholder with only a README and this bundle.
+description: The data repository is a placeholder with a README, a project site config and this bundle.
 tags: [data, layout, placeholder]
-generated: { by: claude-code, at: 2026-12-07 }
+generated: { by: claude-code, at: 2026-12-10 }
 ---
 
 # Architecture
 
-- The repository has one commit, "Initial commit" (`5e82949`).
-- It holds no source code, no package manifest and no data files.
-- Tracked files: `README.md`. This `okf/` bundle was added later.
-- Remote: `https://github.com/chirag127/data`. It is public and not archived (checked 2026-12-07).
-- Purpose is not stated anywhere. [GUESS] The name suggests a future data store.
+- The repository holds no source code, no package manifest and no data files.
+- Tracked files (checked 2026-12-10): `README.md`, `AGENTS.md`, `.gitignore`,
+  `site/site.config.json`, `.github/workflows/site.yml` and this `okf/` bundle.
+- Project site: `site/site.config.json` feeds the shared
+  `chirag127/project-pages` reusable workflow, which builds and deploys to
+  Cloudflare Pages project `data` at https://data-esg.pages.dev.
+- `.gitignore` ignores the site build output (`site/dist/`) and `.wrangler/`.
+- Remote: `https://github.com/chirag127/data`. It is public.
+- Purpose is not stated beyond "a future data store". [GUESS] The name
+  suggests a store for lists or datasets.

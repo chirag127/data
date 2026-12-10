@@ -2,12 +2,13 @@
 type: Reference
 description: Commands that apply to the data repository, with healthy output.
 tags: [data, commands]
-generated: { by: claude-code, at: 2026-12-07 }
+generated: { by: claude-code, at: 2026-12-10 }
 ---
 
 # Commands
 
-The repository has no build, run or test commands. Only Git applies.
+The repository has no local build, test or lint command. Git, a JSON check
+and the CI site deploy apply.
 
 ## Check status
 
@@ -17,14 +18,18 @@ git status --short
 
 Healthy output: empty (clean tree).
 
-## Show history
+## Validate the site config
 
 ```sh
-git log --oneline
+node -e "JSON.parse(require('fs').readFileSync('site/site.config.json','utf8'));console.log('ok')"
 ```
 
-Healthy output (verified 2026-12-07, before the docs commit):
+Healthy output: `ok`.
 
-```text
-5e82949 Initial commit
-```
+## Deploy the site
+
+The GitHub Actions workflow `.github/workflows/site.yml` ("Deploy project
+site") runs on pushes to `main` that change `site/site.config.json` or the
+workflow file, and on manual dispatch. It calls
+`chirag127/project-pages/.github/workflows/deploy-site.yml@main` and needs
+the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets.
