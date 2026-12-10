@@ -2,8 +2,7 @@
 
 ## What it is
 
-This repository is a placeholder. It holds no code, data files or scripts yet.
-Its only tracked file is this README. The GitHub description is empty.
+This repository is the umbrella for small static JSON datasets. Each dataset sits in its own folder under `datasets/`.
 
 ## Install
 
@@ -17,11 +16,15 @@ There are no dependencies to install.
 
 ## Run
 
-Nothing to run. The repository has no entry point.
+Nothing to run. The datasets are static JSON files.
 
 ## Test
 
-There are no tests.
+Each dataset has its own tests. For example:
+
+```sh
+node datasets/india-parliament-api/tests/validate-schema.test.cjs
+```
 
 ## Configuration
 
@@ -30,4 +33,11 @@ There is no configuration.
 ## Project layout
 
 - `README.md`: this file.
+- `datasets/`: one folder per dataset.
 - `okf/`: OKF v0.3 knowledge bundle. Start at `okf/index.md`.
+
+## Datasets
+
+Each dataset lives in its own folder under `datasets/` with its data, schema, OpenAPI file and tests.
+
+- [`datasets/india-parliament-api/`](datasets/india-parliament-api/): Indian Parliamentary Constituencies (Lok Sabha and Rajya Sabha), scaffold with one placeholder record. Moved from `chirag127/india-parliament-api`.

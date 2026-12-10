@@ -17,3 +17,4 @@ generated: { by: claude-code, at: 2026-12-10 }
 - Remote: `https://github.com/chirag127/data`. It is public.
 - Purpose is not stated beyond "a future data store". [GUESS] The name
   suggests a store for lists or datasets.
+- `datasets/india-parliament-api/`: Indian Parliamentary Constituencies scaffold (one placeholder record), moved from the archived `chirag127/india-parliament-api` on 2026-12-10. Its GitHub Pages URL is retired.

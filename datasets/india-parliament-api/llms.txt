@@ -1,0 +1,10 @@
+# Indian Parliamentary Constituencies
+
+Lok Sabha and Rajya Sabha constituency metadata
+
+- API: https://raw.githubusercontent.com/chirag127/data/main/datasets/india-parliament-api/data.json
+- OpenAPI: https://raw.githubusercontent.com/chirag127/data/main/datasets/india-parliament-api/openapi.json
+- Schema: https://raw.githubusercontent.com/chirag127/data/main/datasets/india-parliament-api/data/schema.json
+- License: CC-BY-4.0
+- Source: Election Commission open data
+- Status: india-parliament

@@ -2,13 +2,15 @@
 
 ## What this repo is
 
-`data` is a placeholder repository for a future data store.
-It holds no code, data files or lists yet.
+`data` is the umbrella repository for small static JSON datasets.
+Each dataset lives in its own folder under `datasets/`.
 It also has a small project site on Cloudflare Pages: <https://data-esg.pages.dev>
 
 ## Layout
 
 - `README.md`: what the repo is and how to clone it.
+- `datasets/<name>/`: one dataset each, with data, schema, OpenAPI file and tests.
+- `datasets/<name>/`: one dataset each, with data, schema, OpenAPI file and tests.
 - `site/site.config.json`: content for the project site, including privacy notes.
 - `.github/workflows/site.yml`: deploys the site through the shared
   `chirag127/project-pages` reusable workflow.
@@ -37,6 +39,14 @@ Healthy output:
 ```text
 ok
 ```
+
+Test a dataset (example):
+
+```sh
+node datasets/india-parliament-api/tests/validate-schema.test.cjs
+```
+
+Healthy output ends with `3 passed, 0 failed`.
 
 Deploy the site: push a change to `site/site.config.json` or
 `.github/workflows/site.yml` on `main`, or run the "Deploy project site"
