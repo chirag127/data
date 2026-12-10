@@ -17,7 +17,7 @@
         "stats": [
           {
             "label": "Datasets",
-            "value": "17"
+            "value": "18"
           },
           {
             "label": "Lists",
@@ -109,6 +109,15 @@
       "path": "datasets/wifi-standards",
       "license": "CC0-1.0",
       "summary": "802.11 Wi-Fi standards from legacy to Wi-Fi 7, as static JSON. Scaffold with one placeholder record. Merged from chirag127/wifi-standards-api."
+    },
+    {
+      "slug": "languages",
+      "name": "World Languages",
+      "type": "data",
+      "repoUrl": "https://github.com/chirag127/data",
+      "path": "datasets/languages",
+      "license": "CC0-1.0",
+      "summary": "ISO 639 world languages with name, native name and speakers count, as static JSON. Scaffold with one placeholder record. Merged from chirag127/languages-api."
     }
   ]
 }

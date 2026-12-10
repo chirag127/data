@@ -36,3 +36,6 @@ generated: { by: claude-code, at: 2026-12-10 }
 - `datasets/sql-functions-api/`: SQL Functions scaffold (one placeholder record, CC0-1.0), moved from the archived `chirag127/sql-functions-api` on 2026-12-10, which was then deleted. Its GitHub Pages URL no longer works. Test: `node datasets/sql-functions-api/tests/validate-schema.test.cjs`. Known gap: its schema `id` pattern is uppercase only, but the record id is lowercase; the tests check required fields only.
 - `datasets/mime-types-api/`: sample MIME type mapping (6 records), moved from the archived `chirag127/mime-types-api` on 2026-12-10. Its GitHub Pages URL is retired; use the raw GitHub URL. Test: `node --test datasets/mime-types-api/tests/`.
 - `datasets/wifi-standards/`: 802.11 Wi-Fi standards scaffold (one placeholder record, CC0-1.0), merged from the archived `chirag127/wifi-standards-api` on 2026-12-10, which was then deleted; its GitHub Pages URL is retired and its OpenAPI server URL and schema `$id` point at raw.githubusercontent.com. Test: `node datasets/wifi-standards/tests/validate-schema.test.cjs`.
+- `datasets/languages/`: merged 2026-12-10 from `chirag127/languages-api`
+  (archived scaffold, one placeholder record, CC0-1.0). Its GitHub Pages URL is
+  retired. Test: `node datasets/languages/tests/validate-schema.test.cjs`.

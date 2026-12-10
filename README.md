@@ -57,3 +57,4 @@ Each dataset lives in its own folder under `datasets/` with its data, schema, Op
 - [`datasets/sql-functions-api/`](datasets/sql-functions-api/): SQL aggregate, string, date and math functions across major databases, scaffold with one placeholder record. Moved from `chirag127/sql-functions-api`.
 - [`datasets/mime-types-api/`](datasets/mime-types-api/): sample MIME type to extension mapping (6 records: JSON, HTML, CSS, PDF, PNG, JPEG). Moved from `chirag127/mime-types-api`.
 - [`datasets/wifi-standards/`](datasets/wifi-standards/README.md): 802.11 Wi-Fi standards from legacy to Wi-Fi 7, scaffold with one placeholder record. Merged from `chirag127/wifi-standards-api`.
+- [`datasets/languages/`](datasets/languages/): World Languages (ISO 639) with name, native name and speakers count (scaffold, one placeholder record, CC0-1.0). Merged from `chirag127/languages-api`.
