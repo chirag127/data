@@ -54,3 +54,4 @@ Each dataset lives in its own folder under `datasets/` with its data, schema, Op
 - [`datasets/india-pincode-api/`](datasets/india-pincode-api/): India PIN Code Directory, 2 pilot fixture records (New Delhi GPO and Mumbai GPO). Moved from `chirag127/india-pincode-api`.
 - [`datasets/regex-tokens/`](datasets/regex-tokens/): Regex Tokens (common regex patterns and tokens), scaffold with one placeholder record, CC0-1.0. Moved from `chirag127/regex-tokens-api`.
 - [`datasets/linux-commands-api/`](datasets/linux-commands-api/): Common Linux commands with descriptions and examples (scaffold, one placeholder record). Moved from `chirag127/linux-commands-api`.
+- [`datasets/sql-functions-api/`](datasets/sql-functions-api/): SQL aggregate, string, date and math functions across major databases, scaffold with one placeholder record. Moved from `chirag127/sql-functions-api`.
