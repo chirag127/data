@@ -1,0 +1,9 @@
+{
+  "name": "data",
+  "private": true,
+  "description": "Static JSON datasets. Each dataset lives in datasets/<name>/.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node scripts/test-all.cjs"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "status": "healthy",
+  "lastUpdated": "2026-08-25T13:59:36.350Z",
+  "sourceUpdatedAt": "2026-08-25T13:59:36.350Z",
+  "retrievedAt": "2026-08-25T13:59:36.350Z",
+  "recordCount": 3,
+  "version": "1.0.0",
+  "schemaVersion": "1.0.0",
+  "source": "Pilot fixture records. The intended source is the Ministry of Personnel open notification, which has not been imported yet.",
+  "license": "public-domain",
+  "updateCadence": "manual",
+  "nextUpdateDue": null,
+  "lastFailedAt": null,
+  "failureReason": null
+}

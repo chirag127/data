@@ -1,0 +1,49 @@
+openapi: 3.1.0
+info:
+  title: India Public Holidays
+  description: >-
+    India public holidays. The dataset holds only 3 pilot fixture records
+    (Republic Day, Independence Day and Gandhi Jayanti 2026). It is not a
+    complete holiday list.
+  version: 1.0.0
+  license:
+    name: public-domain
+servers:
+  - url: https://raw.githubusercontent.com/chirag127/data/main/datasets/india-holidays-api
+    description: Raw files in the chirag127/data repository
+paths:
+  /data.json:
+    get:
+      summary: List all records
+      operationId: listData
+      responses:
+        '200':
+          description: JSON array of holiday records
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HolidayList'
+  /meta.json:
+    get:
+      summary: Dataset metadata
+      operationId: getMeta
+      responses:
+        '200':
+          description: Metadata object
+          content:
+            application/json:
+              schema: { type: object }
+components:
+  schemas:
+    Holiday:
+      type: object
+      required: [id, name, country, status]
+      properties:
+        id: { type: string, description: 'Date of the holiday, YYYY-MM-DD' }
+        name: { type: string }
+        country: { type: string }
+        status: { type: string }
+    HolidayList:
+      type: array
+      items:
+        $ref: '#/components/schemas/Holiday'

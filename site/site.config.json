@@ -17,7 +17,7 @@
         "stats": [
           {
             "label": "Datasets",
-            "value": "19"
+            "value": "20"
           },
           {
             "label": "Lists",
@@ -127,6 +127,32 @@
       "path": "datasets/upsc-syllabus-api",
       "license": "CC-BY-4.0",
       "summary": "UPSC CSE prelims and mains syllabus with optional subjects, as static JSON. Scaffold with one placeholder record. Merged from chirag127/upsc-syllabus-api."
+    },
+    {
+      "slug": "india-holidays-api",
+      "name": "India public holidays",
+      "type": "data",
+      "repoUrl": "https://github.com/chirag127/data",
+      "path": "datasets/india-holidays-api",
+      "summary": "Static JSON for India public holidays. It holds only 3 pilot fixture records and is not a complete holiday list.",
+      "details": {
+        "stats": [
+          {
+            "label": "Records",
+            "value": "3"
+          }
+        ]
+      },
+      "legal": {
+        "lastUpdated": "2026-12-10",
+        "contact": "https://github.com/chirag127/data/issues",
+        "dataCollected": [],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "This dataset is a static file. It collects and keeps no data about you.",
+        "permissions": [],
+        "notes": "Moved from the deleted repository chirag127/india-holidays-api on 2026-12-10."
+      }
     }
   ]
 }

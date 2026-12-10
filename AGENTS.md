@@ -17,7 +17,15 @@ It also has a small project site on Cloudflare Pages: <https://data-esg.pages.de
 
 ## Commands
 
-There is no local build, test or lint command. The repo has no package manifest.
+There is no build or lint step and no dependencies.
+
+Run every dataset test (`scripts/test-all.cjs`):
+
+```sh
+npm test
+```
+
+Healthy output ends with `<n> datasets, 0 failed`.
 
 Check the tree:
 

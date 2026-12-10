@@ -40,3 +40,5 @@ generated: { by: claude-code, at: 2026-12-10 }
   (archived scaffold, one placeholder record, CC0-1.0). Its GitHub Pages URL is
   retired. Test: `node datasets/languages/tests/validate-schema.test.cjs`.
 - `datasets/upsc-syllabus-api/`: UPSC Civil Services Syllabus scaffold (one placeholder record, CC-BY-4.0), moved from the archived `chirag127/upsc-syllabus-api` on 2026-12-10. Its GitHub Pages URL is retired.
+- `datasets/india-holidays-api/`: India public holidays pilot fixture (3 records), moved from the archived `chirag127/india-holidays-api` on 2026-12-10. Its GitHub Pages URL is retired. A copy is also in `chirag127/apis` under `datasets/india-holidays-api`.
+- `npm test` runs `scripts/test-all.cjs`: it checks the site config and runs every `datasets/<name>/test.cjs` and `datasets/<name>/tests/*.test.cjs`.

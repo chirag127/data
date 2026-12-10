@@ -20,6 +20,12 @@ Nothing to run. The datasets are static JSON files.
 
 ## Test
 
+Run every dataset test at once:
+
+```sh
+npm test
+```
+
 Each dataset has its own tests. For example:
 
 ```sh
@@ -59,3 +65,4 @@ Each dataset lives in its own folder under `datasets/` with its data, schema, Op
 - [`datasets/wifi-standards/`](datasets/wifi-standards/README.md): 802.11 Wi-Fi standards from legacy to Wi-Fi 7, scaffold with one placeholder record. Merged from `chirag127/wifi-standards-api`.
 - [`datasets/languages/`](datasets/languages/): World Languages (ISO 639) with name, native name and speakers count (scaffold, one placeholder record, CC0-1.0). Merged from `chirag127/languages-api`.
 - [`datasets/upsc-syllabus-api/`](datasets/upsc-syllabus-api/): UPSC Civil Services Syllabus (prelims, mains and optional subjects), scaffold with one placeholder record. Moved from `chirag127/upsc-syllabus-api`.
+- [`datasets/india-holidays-api/`](datasets/india-holidays-api/): India public holidays, pilot fixture with 3 records (not a complete list). Moved from `chirag127/india-holidays-api`.

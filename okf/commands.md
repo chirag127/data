@@ -33,3 +33,11 @@ site") runs on pushes to `main` that change `site/site.config.json` or the
 workflow file, and on manual dispatch. It calls
 `chirag127/project-pages/.github/workflows/deploy-site.yml@main` and needs
 the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets.
+
+## Test all datasets
+
+```sh
+npm test
+```
+
+Healthy output ends with `<n> datasets, 0 failed`.
