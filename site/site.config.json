@@ -17,7 +17,7 @@
         "stats": [
           {
             "label": "Datasets",
-            "value": "16"
+            "value": "17"
           },
           {
             "label": "Lists",
@@ -100,6 +100,15 @@
       "path": "datasets/linux-commands-api",
       "license": "CC0-1.0",
       "summary": "Common Linux commands with descriptions and examples, as static JSON. Scaffold with one placeholder record. Merged from chirag127/linux-commands-api."
+    },
+    {
+      "slug": "wifi-standards",
+      "name": "Wi-Fi Standards",
+      "type": "data",
+      "repoUrl": "https://github.com/chirag127/data",
+      "path": "datasets/wifi-standards",
+      "license": "CC0-1.0",
+      "summary": "802.11 Wi-Fi standards from legacy to Wi-Fi 7, as static JSON. Scaffold with one placeholder record. Merged from chirag127/wifi-standards-api."
     }
   ]
 }
