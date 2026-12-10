@@ -9,6 +9,7 @@ It also has a small project site on Cloudflare Pages: <https://data-esg.pages.de
 ## Layout
 
 - `README.md`: what the repo is and how to clone it.
+- `datasets/<name>/`: one dataset each, with JSON, schemas, scripts and tests.
 - `datasets/<name>/`: one dataset each, with data, schema, OpenAPI file and tests.
 - `datasets/<name>/`: one dataset each, with data, schema, OpenAPI file and tests.
 - `site/site.config.json`: content for the project site, including privacy notes.
@@ -44,6 +45,14 @@ Test a dataset (example):
 
 ```sh
 node datasets/india-parliament-api/tests/validate-schema.test.cjs
+```
+
+Healthy output ends with `3 passed, 0 failed`.
+
+Check a dataset (each folder has a test; tds-rates shown):
+
+```sh
+node datasets/tds-rates/tests/validate-schema.test.cjs
 ```
 
 Healthy output ends with `3 passed, 0 failed`.

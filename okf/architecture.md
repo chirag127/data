@@ -18,3 +18,6 @@ generated: { by: claude-code, at: 2026-12-10 }
 - Purpose is not stated beyond "a future data store". [GUESS] The name
   suggests a store for lists or datasets.
 - `datasets/india-parliament-api/`: Indian Parliamentary Constituencies scaffold (one placeholder record), moved from the archived `chirag127/india-parliament-api` on 2026-12-10. Its GitHub Pages URL is retired.
+- `datasets/tds-rates/`: merged 2026-12-10 from `chirag127/tds-rates-api`
+  (archived scaffold, one placeholder record, CC-BY-4.0). Test:
+  `node datasets/tds-rates/tests/validate-schema.test.cjs`.

@@ -17,7 +17,7 @@
         "stats": [
           {
             "label": "Datasets",
-            "value": "1"
+            "value": "2"
           },
           {
             "label": "Lists",
@@ -35,6 +35,15 @@
         "permissions": [],
         "notes": "The repository holds static JSON datasets and small validation scripts. They collect no personal data."
       }
+    },
+    {
+      "slug": "tds-rates",
+      "name": "TDS Rates",
+      "type": "data",
+      "repoUrl": "https://github.com/chirag127/data",
+      "path": "datasets/tds-rates",
+      "license": "CC-BY-4.0",
+      "summary": "Indian TDS rates by section and payee type, as static JSON. Scaffold with one placeholder record. Merged from chirag127/tds-rates-api."
     }
   ]
 }

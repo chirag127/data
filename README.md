@@ -41,3 +41,5 @@ There is no configuration.
 Each dataset lives in its own folder under `datasets/` with its data, schema, OpenAPI file and tests.
 
 - [`datasets/india-parliament-api/`](datasets/india-parliament-api/): Indian Parliamentary Constituencies (Lok Sabha and Rajya Sabha), scaffold with one placeholder record. Moved from `chirag127/india-parliament-api`.
+- [`datasets/tds-rates`](datasets/tds-rates/): Indian TDS rates by section and payee type (scaffold, one placeholder record). Merged from `chirag127/tds-rates-api`.
+

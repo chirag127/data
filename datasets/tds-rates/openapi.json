@@ -1,0 +1,55 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "TDS Rates",
+    "description": "TDS rates by section and payee type",
+    "version": "1.0.0",
+    "license": {
+      "name": "CC-BY-4.0"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://raw.githubusercontent.com/chirag127/data/main/datasets/tds-rates",
+      "description": "GitHub raw files"
+    }
+  ],
+  "paths": {
+    "/data.json": {
+      "get": {
+        "summary": "TDS Rates data",
+        "description": "TDS rates by section and payee type",
+        "responses": {
+          "200": {
+            "description": "JSON response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/tds": {
+      "get": {
+        "summary": "TDS Rates",
+        "description": "TDS rates by section and payee type",
+        "responses": {
+          "200": {
+            "description": "JSON response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
