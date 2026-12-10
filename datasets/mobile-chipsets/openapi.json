@@ -1,0 +1,55 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Mobile Chipsets",
+    "description": "Snapdragon, MediaTek, Exynos chipsets with specs and benchmark scores",
+    "version": "1.0.0",
+    "license": {
+      "name": "CC-BY-4.0"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://raw.githubusercontent.com/chirag127/data/main/datasets/mobile-chipsets",
+      "description": "Raw files on GitHub"
+    }
+  ],
+  "paths": {
+    "/data.json": {
+      "get": {
+        "summary": "Mobile Chipsets data",
+        "description": "Snapdragon, MediaTek, Exynos chipsets with specs and benchmark scores",
+        "responses": {
+          "200": {
+            "description": "JSON response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/chipsets": {
+      "get": {
+        "summary": "Mobile Chipsets",
+        "description": "Snapdragon, MediaTek, Exynos chipsets with specs and benchmark scores",
+        "responses": {
+          "200": {
+            "description": "JSON response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

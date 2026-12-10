@@ -17,7 +17,7 @@
         "stats": [
           {
             "label": "Datasets",
-            "value": "9"
+            "value": "10"
           },
           {
             "label": "Lists",
@@ -53,6 +53,35 @@
       "path": "datasets/jee-syllabus",
       "license": "CC-BY-4.0",
       "summary": "JEE Main and Advanced syllabus, as static JSON. Scaffold with one placeholder record. Merged from chirag127/jee-syllabus-api."
+    },
+    {
+      "slug": "mobile-chipsets",
+      "name": "Mobile Chipsets",
+      "type": "data",
+      "repoUrl": "https://github.com/chirag127/data/tree/main/datasets/mobile-chipsets",
+      "summary": "Snapdragon, MediaTek and Exynos chipsets dataset scaffold with one placeholder record. Moved from chirag127/mobile-chipsets-api.",
+      "details": {
+        "stats": [
+          {
+            "label": "Records",
+            "value": "1 (scaffold)"
+          },
+          {
+            "label": "License",
+            "value": "CC-BY-4.0 data, MIT code"
+          }
+        ]
+      },
+      "legal": {
+        "lastUpdated": "2026-12-10",
+        "contact": "https://github.com/chirag127/data/issues",
+        "dataCollected": [],
+        "dataStored": [],
+        "dataSent": [],
+        "retention": "Static reference dataset scaffold. It collects and keeps no data about you.",
+        "permissions": [],
+        "notes": "Moved from the archived chirag127/mobile-chipsets-api on 2026-12-10. Holds one placeholder scaffold record."
+      }
     }
   ]
 }
