@@ -67,3 +67,4 @@ Each dataset lives in its own folder under `datasets/` with its data, schema, Op
 - [`datasets/upsc-syllabus-api/`](datasets/upsc-syllabus-api/): UPSC Civil Services Syllabus (prelims, mains and optional subjects), scaffold with one placeholder record. Moved from `chirag127/upsc-syllabus-api`.
 - [`datasets/india-holidays-api/`](datasets/india-holidays-api/): India public holidays, pilot fixture with 3 records (not a complete list). Moved from `chirag127/india-holidays-api`.
 - [`datasets/programming-languages-api/`](datasets/programming-languages-api/): Major programming languages with paradigms and typing, scaffold with one placeholder record. Moved from `chirag127/programming-languages-api`.
+- [`datasets/math-formulas-api/`](datasets/math-formulas-api/): Mathematics Formulas (algebra, calculus, trigonometry, geometry and statistics), scaffold with one placeholder record. Moved from `chirag127/math-formulas-api`.
