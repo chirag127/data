@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/chirag127/data/blob/main/datasets/rbi-policy-rates/schema.json",
+  "title": "RBI Policy Rates",
+  "description": "Current and historical RBI repo rate, reverse repo rate, CRR, SLR and SDF.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "name", "unit", "status"],
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "Unique identifier, for example repo-rate." },
+      "name": { "type": "string", "description": "Display name, for example Repo Rate." },
+      "value": { "type": ["number", "null"], "description": "Rate in the given unit. Null until a source refresh fills it." },
+      "unit": { "type": "string", "description": "Unit of the value, for example percent." },
+      "status": { "type": "string", "description": "Record status, for example awaiting-source-refresh." }
+    }
+  }
+}
