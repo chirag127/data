@@ -1,0 +1,10 @@
+# Indian Railway Stations
+
+All 7000+ railway stations with code, zone, division, state, and coordinates
+
+- API: https://raw.githubusercontent.com/chirag127/data/main/datasets/india-railway-stations-api/data.json
+- OpenAPI: https://raw.githubusercontent.com/chirag127/data/main/datasets/india-railway-stations-api/openapi.json
+- Schema: https://raw.githubusercontent.com/chirag127/data/main/datasets/india-railway-stations-api/data/schema.json
+- License: CC-BY-4.0
+- Source: IRCTC / RailYatri open data
+- Status: india-railway-stations
