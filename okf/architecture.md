@@ -10,6 +10,12 @@ generated: { by: claude-code, at: 2026-12-10 }
 - The repository holds no source code, no package manifest and no data files.
 - Tracked files (checked 2026-12-10): `README.md`, `AGENTS.md`, `.gitignore`,
   `site/site.config.json`, `.github/workflows/site.yml` and this `okf/` bundle.
+- `apis/fear-greed-index-api/` (added 2026-12-10): Git submodule of
+  `chirag127/fear-greed-index-api`, a live static JSON API for market
+  sentiment that collects hourly and serves from
+  https://chirag127.github.io/fear-greed-index-api/. It stays its own repo
+  because outside consumers use its Pages URL and its Actions schedule.
+  `npm test` does not run it; its own test is `node scripts/verify.mjs`.
 - Project site: `site/site.config.json` feeds the shared
   `chirag127/project-pages` reusable workflow, which builds and deploys to
   Cloudflare Pages project `data` at https://data-esg.pages.dev.

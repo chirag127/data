@@ -1,0 +1,4 @@
+[submodule "apis/fear-greed-index-api"]
+	path = apis/fear-greed-index-api
+	url = https://github.com/chirag127/fear-greed-index-api.git
+	branch = main

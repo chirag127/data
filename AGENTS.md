@@ -13,6 +13,9 @@ It also has a small project site on Cloudflare Pages: <https://data-esg.pages.de
 - `site/site.config.json`: content for the project site, including privacy notes.
 - `.github/workflows/site.yml`: deploys the site through the shared
   `chirag127/project-pages` reusable workflow.
+- `apis/<name>/`: live, auto-updating APIs that keep their own repo, added as
+  Git submodules (for example `apis/fear-greed-index-api`). Change them in
+  their own repo, then bump the submodule pointer here.
 - `okf/`: OKF v0.3 knowledge bundle. Start at `okf/index.md`.
 
 ## Commands
