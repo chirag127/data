@@ -44,3 +44,4 @@ generated: { by: claude-code, at: 2026-12-10 }
 - `npm test` runs `scripts/test-all.cjs`: it checks the site config and runs every `datasets/<name>/test.cjs` and `datasets/<name>/tests/*.test.cjs`.
 - `datasets/programming-languages-api/`: Programming Languages scaffold (one placeholder record, CC0-1.0), moved from the archived `chirag127/programming-languages-api` on 2026-12-10. The source repo was deleted after the merge, so its GitHub Pages URL no longer works. The merged schema fixes the uppercase-only `id` pattern.
 - `datasets/math-formulas-api/`: Mathematics Formulas scaffold (one placeholder record), moved from the archived `chirag127/math-formulas-api` on 2026-12-10. Its GitHub Pages URL is retired.
+- `datasets/indian-banks-api/`: Indian scheduled commercial banks scaffold (one placeholder record), moved from the archived `chirag127/indian-banks-api` on 2026-12-10. Its GitHub Pages URL is retired.

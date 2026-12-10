@@ -17,7 +17,7 @@
         "stats": [
           {
             "label": "Datasets",
-            "value": "22"
+            "value": "23"
           },
           {
             "label": "Lists",
@@ -162,6 +162,24 @@
       "path": "datasets/programming-languages-api",
       "license": "CC0-1.0",
       "summary": "Major programming languages with paradigms and typing, as static JSON. Scaffold with one placeholder record. Merged from chirag127/programming-languages-api."
+    },
+    {
+      "slug": "indian-banks-api",
+      "name": "Indian Banks Directory",
+      "type": "data",
+      "repoUrl": "https://github.com/chirag127/data",
+      "path": "datasets/indian-banks-api",
+      "summary": "Static JSON dataset for Indian scheduled commercial banks (IFSC prefix, headquarters, type). Scaffold with one placeholder record.",
+      "homepage": "https://raw.githubusercontent.com/chirag127/data/main/datasets/indian-banks-api/api/v1/data.json",
+      "license": "CC-BY-4.0",
+      "details": {
+        "stats": [
+          {
+            "label": "Records",
+            "value": "1 (placeholder)"
+          }
+        ]
+      }
     }
   ]
 }
