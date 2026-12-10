@@ -17,7 +17,7 @@
         "stats": [
           {
             "label": "Datasets",
-            "value": "12"
+            "value": "13"
           },
           {
             "label": "Lists",
@@ -82,6 +82,15 @@
         "permissions": [],
         "notes": "Moved from the archived chirag127/mobile-chipsets-api on 2026-12-10. Holds one placeholder scaffold record."
       }
+    },
+    {
+      "slug": "regex-tokens",
+      "name": "Regex Tokens",
+      "type": "data",
+      "repoUrl": "https://github.com/chirag127/data",
+      "path": "datasets/regex-tokens",
+      "license": "CC0-1.0",
+      "summary": "Common regex patterns and tokens, as static JSON. Scaffold with one placeholder record. Merged from chirag127/regex-tokens-api."
     }
   ]
 }

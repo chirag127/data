@@ -52,3 +52,4 @@ Each dataset lives in its own folder under `datasets/` with its data, schema, Op
 - [`datasets/mobile-chipsets/`](datasets/mobile-chipsets/): Snapdragon, MediaTek and Exynos chipsets with specs and benchmark scores, scaffold with one placeholder record. Moved from `chirag127/mobile-chipsets-api`.
 - [`datasets/indian-crops-api/`](datasets/indian-crops-api/): Indian Crops (season, soil type and yield), scaffold with one placeholder record. Moved from `chirag127/indian-crops-api`.
 - [`datasets/india-pincode-api/`](datasets/india-pincode-api/): India PIN Code Directory, 2 pilot fixture records (New Delhi GPO and Mumbai GPO). Moved from `chirag127/india-pincode-api`.
+- [`datasets/regex-tokens/`](datasets/regex-tokens/): Regex Tokens (common regex patterns and tokens), scaffold with one placeholder record, CC0-1.0. Moved from `chirag127/regex-tokens-api`.
