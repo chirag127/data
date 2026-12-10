@@ -17,7 +17,7 @@
         "stats": [
           {
             "label": "Datasets",
-            "value": "20"
+            "value": "21"
           },
           {
             "label": "Lists",
@@ -153,6 +153,15 @@
         "permissions": [],
         "notes": "Moved from the deleted repository chirag127/india-holidays-api on 2026-12-10."
       }
+    },
+    {
+      "slug": "programming-languages",
+      "name": "Programming Languages",
+      "type": "data",
+      "repoUrl": "https://github.com/chirag127/data",
+      "path": "datasets/programming-languages-api",
+      "license": "CC0-1.0",
+      "summary": "Major programming languages with paradigms and typing, as static JSON. Scaffold with one placeholder record. Merged from chirag127/programming-languages-api."
     }
   ]
 }
