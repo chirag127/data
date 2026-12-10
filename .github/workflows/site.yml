@@ -1,10 +1,16 @@
 name: Deploy project site
 
+# Builds site/ (Next.js 16 static export + Fumadocs) and deploys it to the
+# Cloudflare Pages project "data" (https://data-esg.pages.dev), the same target
+# the old project-pages workflow used.
 on:
   push:
     branches: [main]
     paths:
-      - site/site.config.json
+      - site/**
+      - datasets/**/README.md
+      - datasets/**/LICENSE*
+      - README.md
       - .github/workflows/site.yml
   workflow_dispatch:
 
@@ -12,14 +18,47 @@ permissions:
   contents: read
   deployments: write
 
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   site:
-    uses: chirag127/project-pages/.github/workflows/deploy-site.yml@main
-    with:
-      project-name: data
-      config: site/site.config.json
-      production-branch: main
-      submodules: "false"
-    secrets:
-      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Full history: page dates come from the last commit of each source file.
+          fetch-depth: 0
+          persist-credentials: false
+      # pnpm version comes from packageManager in site/package.json.
+      - uses: pnpm/action-setup@v6
+        with:
+          package_json_file: site/package.json
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: pnpm
+          cache-dependency-path: site/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm lint
+      - run: pnpm test
+      - run: pnpm build
+      - name: Speed budget (300 KB gzip first-load JS per page)
+        run: pnpm check:budget
+      - name: File count (fail above 19,000)
+        run: pnpm check:files
+      - name: Deploy to Cloudflare Pages
+        if: github.ref == 'refs/heads/main'
+        working-directory: site
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: >-
+          pnpm dlx wrangler@4.173.0 pages deploy out
+          --project-name=data --branch=main --commit-hash=${{ github.sha }}

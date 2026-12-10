@@ -1,0 +1,4 @@
+# Old Starlight URLs that changed name. Cloudflare Pages reads this file.
+/sitemap-index.xml /sitemap.xml 301
+/sitemap-0.xml /sitemap.xml 301
+/llms-small.txt /llms.txt 301

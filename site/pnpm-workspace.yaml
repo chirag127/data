@@ -1,0 +1,12 @@
+allowBuilds:
+  esbuild: true
+  sharp: true
+  "@swc/core": true
+  "@parcel/watcher": true
+  unrs-resolver: true
+  pagefind: true
+minimumReleaseAgeExclude:
+  - "@types/node@26.6.12"
+  - fumadocs-core@16.20.4
+  - fumadocs-mdx@16.1.1
+  - fumadocs-ui@16.20.4
