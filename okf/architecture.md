@@ -22,3 +22,4 @@ generated: { by: claude-code, at: 2026-12-10 }
   (archived scaffold, one placeholder record, CC-BY-4.0). Test:
   `node datasets/tds-rates/tests/validate-schema.test.cjs`.
 - `datasets/indian-foods-api/`: Indian Foods scaffold (one placeholder record), moved from the archived `chirag127/indian-foods-api` on 2026-12-10. Its GitHub Pages URL is retired.
+- `datasets/usb-standards/`: USB standards scaffold (one placeholder record), moved from the archived `chirag127/usb-standards-api` on 2026-12-10. Its GitHub Pages URL is retired.

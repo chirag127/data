@@ -43,3 +43,4 @@ Each dataset lives in its own folder under `datasets/` with its data, schema, Op
 - [`datasets/india-parliament-api/`](datasets/india-parliament-api/): Indian Parliamentary Constituencies (Lok Sabha and Rajya Sabha), scaffold with one placeholder record. Moved from `chirag127/india-parliament-api`.
 - [`datasets/tds-rates`](datasets/tds-rates/): Indian TDS rates by section and payee type (scaffold, one placeholder record). Merged from `chirag127/tds-rates-api`.
 - [`datasets/indian-foods-api/`](datasets/indian-foods-api/): Indian Foods (dishes with ingredients, calories and dietary info), scaffold with one placeholder record. Moved from `chirag127/indian-foods-api`.
+- [`datasets/usb-standards/`](datasets/usb-standards/): USB 2.0/3.x/4 standards with speeds, connectors and power delivery, scaffold with one placeholder record. Moved from `chirag127/usb-standards-api`.
