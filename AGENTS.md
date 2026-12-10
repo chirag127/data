@@ -47,6 +47,14 @@ node datasets/india-parliament-api/tests/validate-schema.test.cjs
 
 Healthy output ends with `3 passed, 0 failed`.
 
+Test the mime-types dataset (Node test runner):
+
+```sh
+node --test datasets/mime-types-api/tests/
+```
+
+Healthy output includes `pass 4` and `fail 0`.
+
 Deploy the site: push a change to `site/site.config.json` or
 `.github/workflows/site.yml` on `main`, or run the "Deploy project site"
 workflow by hand. It needs the `CLOUDFLARE_API_TOKEN` and
