@@ -48,3 +48,4 @@ Each dataset lives in its own folder under `datasets/` with its data, schema, Op
 - [`datasets/jee-syllabus/`](datasets/jee-syllabus/): JEE Main and Advanced syllabus, scaffold with one placeholder record. Moved from `chirag127/jee-syllabus-api`.
 - [`datasets/india-railway-stations-api/`](datasets/india-railway-stations-api/): Indian Railway Stations, scaffold with one placeholder record. Moved from `chirag127/india-railway-stations-api`.
 - [`datasets/ipo-performance/`](datasets/ipo-performance/README.md): Indian IPO listing performance and subscription data, scaffold with one placeholder record. Merged from the former `chirag127/ipo-performance-api` repository.
+- [`datasets/indian-spices/`](datasets/indian-spices/): Indian Spices (botanical name, flavor profile, medicinal properties), scaffold with one placeholder record. Moved from `chirag127/indian-spices-api`.

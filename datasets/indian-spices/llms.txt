@@ -1,0 +1,10 @@
+# Indian Spices
+
+Indian spices with botanical name, flavor profile, and medicinal properties
+
+- API: https://raw.githubusercontent.com/chirag127/data/main/datasets/indian-spices/api/v1/data.json
+- OpenAPI: https://raw.githubusercontent.com/chirag127/data/main/datasets/indian-spices/openapi.yaml
+- Schema: https://raw.githubusercontent.com/chirag127/data/main/datasets/indian-spices/schemas/data.json
+- License: CC-BY-4.0
+- Source: Reference compilation
+- Status: scaffold
