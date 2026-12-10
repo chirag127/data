@@ -45,3 +45,4 @@ generated: { by: claude-code, at: 2026-12-10 }
 - `datasets/programming-languages-api/`: Programming Languages scaffold (one placeholder record, CC0-1.0), moved from the archived `chirag127/programming-languages-api` on 2026-12-10. The source repo was deleted after the merge, so its GitHub Pages URL no longer works. The merged schema fixes the uppercase-only `id` pattern.
 - `datasets/math-formulas-api/`: Mathematics Formulas scaffold (one placeholder record), moved from the archived `chirag127/math-formulas-api` on 2026-12-10. Its GitHub Pages URL is retired.
 - `datasets/indian-banks-api/`: Indian scheduled commercial banks scaffold (one placeholder record), moved from the archived `chirag127/indian-banks-api` on 2026-12-10. Its GitHub Pages URL is retired.
+- `datasets/json-schema-ref-api/`: JSON Schema draft 2020-12 keywords scaffold (one placeholder record), moved from the archived `chirag127/json-schema-ref-api` on 2026-12-10. Its GitHub Pages URL is retired.

@@ -69,3 +69,4 @@ Each dataset lives in its own folder under `datasets/` with its data, schema, Op
 - [`datasets/programming-languages-api/`](datasets/programming-languages-api/): Major programming languages with paradigms and typing, scaffold with one placeholder record. Moved from `chirag127/programming-languages-api`.
 - [`datasets/math-formulas-api/`](datasets/math-formulas-api/): Mathematics Formulas (algebra, calculus, trigonometry, geometry and statistics), scaffold with one placeholder record. Moved from `chirag127/math-formulas-api`.
 - [`datasets/indian-banks-api/`](datasets/indian-banks-api/): Indian scheduled commercial banks (IFSC prefix, headquarters, type), scaffold with one placeholder record. Moved from `chirag127/indian-banks-api`.
+- [`datasets/json-schema-ref-api/`](datasets/json-schema-ref-api/): JSON Schema draft 2020-12 keywords, scaffold with one placeholder record. Moved from `chirag127/json-schema-ref-api`.

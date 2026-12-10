@@ -17,7 +17,7 @@
         "stats": [
           {
             "label": "Datasets",
-            "value": "23"
+            "value": "24"
           },
           {
             "label": "Lists",
@@ -180,6 +180,15 @@
           }
         ]
       }
+    },
+    {
+      "slug": "json-schema-ref-api",
+      "name": "JSON Schema Keywords",
+      "type": "data",
+      "repoUrl": "https://github.com/chirag127/data",
+      "path": "datasets/json-schema-ref-api",
+      "license": "CC0-1.0",
+      "summary": "JSON Schema draft 2020-12 keywords with descriptions and examples, as static JSON. Scaffold with one placeholder record. Merged from chirag127/json-schema-ref-api."
     }
   ]
 }
