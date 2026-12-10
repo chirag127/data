@@ -23,3 +23,4 @@ generated: { by: claude-code, at: 2026-12-10 }
   `node datasets/tds-rates/tests/validate-schema.test.cjs`.
 - `datasets/indian-foods-api/`: Indian Foods scaffold (one placeholder record), moved from the archived `chirag127/indian-foods-api` on 2026-12-10. Its GitHub Pages URL is retired.
 - `datasets/usb-standards/`: USB standards scaffold (one placeholder record), moved from the archived `chirag127/usb-standards-api` on 2026-12-10. Its GitHub Pages URL is retired.
+- `datasets/rbi-policy-rates/`: RBI policy rates JSON Schema only (no records), merged on 2026-12-10 from the archived `chirag127/rbi-rates-api` (CC-BY-4.0), whose rate values were all null. The source repo was deleted after the merge, so its GitHub Pages URL no longer works. The merged schema fixes two source bugs: the `id` pattern was uppercase only and `value` was typed as an object.
