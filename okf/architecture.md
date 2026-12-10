@@ -39,3 +39,4 @@ generated: { by: claude-code, at: 2026-12-10 }
 - `datasets/languages/`: merged 2026-12-10 from `chirag127/languages-api`
   (archived scaffold, one placeholder record, CC0-1.0). Its GitHub Pages URL is
   retired. Test: `node datasets/languages/tests/validate-schema.test.cjs`.
+- `datasets/upsc-syllabus-api/`: UPSC Civil Services Syllabus scaffold (one placeholder record, CC-BY-4.0), moved from the archived `chirag127/upsc-syllabus-api` on 2026-12-10. Its GitHub Pages URL is retired.

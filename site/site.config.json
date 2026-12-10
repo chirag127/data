@@ -17,7 +17,7 @@
         "stats": [
           {
             "label": "Datasets",
-            "value": "18"
+            "value": "19"
           },
           {
             "label": "Lists",
@@ -118,6 +118,15 @@
       "path": "datasets/languages",
       "license": "CC0-1.0",
       "summary": "ISO 639 world languages with name, native name and speakers count, as static JSON. Scaffold with one placeholder record. Merged from chirag127/languages-api."
+    },
+    {
+      "slug": "upsc-syllabus-api",
+      "name": "UPSC Civil Services Syllabus",
+      "type": "data",
+      "repoUrl": "https://github.com/chirag127/data",
+      "path": "datasets/upsc-syllabus-api",
+      "license": "CC-BY-4.0",
+      "summary": "UPSC CSE prelims and mains syllabus with optional subjects, as static JSON. Scaffold with one placeholder record. Merged from chirag127/upsc-syllabus-api."
     }
   ]
 }
