@@ -45,3 +45,4 @@ Each dataset lives in its own folder under `datasets/` with its data, schema, Op
 - [`datasets/indian-foods-api/`](datasets/indian-foods-api/): Indian Foods (dishes with ingredients, calories and dietary info), scaffold with one placeholder record. Moved from `chirag127/indian-foods-api`.
 - [`datasets/usb-standards/`](datasets/usb-standards/): USB 2.0/3.x/4 standards with speeds, connectors and power delivery, scaffold with one placeholder record. Moved from `chirag127/usb-standards-api`.
 - [`datasets/rbi-policy-rates/`](datasets/rbi-policy-rates/): RBI policy rates (repo rate, reverse repo rate, CRR, SLR, SDF), JSON Schema only, no records yet. Adapted from `chirag127/rbi-rates-api` (CC-BY-4.0), which was archived and then deleted; its GitHub Pages URL no longer works.
+- [`datasets/jee-syllabus/`](datasets/jee-syllabus/): JEE Main and Advanced syllabus, scaffold with one placeholder record. Moved from `chirag127/jee-syllabus-api`.

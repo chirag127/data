@@ -17,7 +17,7 @@
         "stats": [
           {
             "label": "Datasets",
-            "value": "5"
+            "value": "6"
           },
           {
             "label": "Lists",
@@ -44,6 +44,15 @@
       "path": "datasets/tds-rates",
       "license": "CC-BY-4.0",
       "summary": "Indian TDS rates by section and payee type, as static JSON. Scaffold with one placeholder record. Merged from chirag127/tds-rates-api."
+    },
+    {
+      "slug": "jee-syllabus",
+      "name": "JEE Syllabus",
+      "type": "data",
+      "repoUrl": "https://github.com/chirag127/data",
+      "path": "datasets/jee-syllabus",
+      "license": "CC-BY-4.0",
+      "summary": "JEE Main and Advanced syllabus, as static JSON. Scaffold with one placeholder record. Merged from chirag127/jee-syllabus-api."
     }
   ]
 }
