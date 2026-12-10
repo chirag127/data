@@ -17,7 +17,7 @@
         "stats": [
           {
             "label": "Datasets",
-            "value": "13"
+            "value": "14"
           },
           {
             "label": "Lists",
@@ -91,6 +91,15 @@
       "path": "datasets/regex-tokens",
       "license": "CC0-1.0",
       "summary": "Common regex patterns and tokens, as static JSON. Scaffold with one placeholder record. Merged from chirag127/regex-tokens-api."
+    },
+    {
+      "slug": "linux-commands",
+      "name": "Linux Commands",
+      "type": "data",
+      "repoUrl": "https://github.com/chirag127/data",
+      "path": "datasets/linux-commands-api",
+      "license": "CC0-1.0",
+      "summary": "Common Linux commands with descriptions and examples, as static JSON. Scaffold with one placeholder record. Merged from chirag127/linux-commands-api."
     }
   ]
 }
