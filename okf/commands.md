@@ -1,14 +1,15 @@
 ---
 type: Reference
+title: Data repository commands
 description: Commands that apply to the data repository, with healthy output.
 tags: [data, commands]
-generated: { by: claude-code, at: 2026-12-10 }
+generated: { by: "omp/gemini-4-carbon", at: "2026-12-22T20:00:00Z" }
 ---
 
 # Commands
 
-The repository has no local build, test or lint command. Git, a JSON check
-and the CI site deploy apply.
+`npm test` runs the dataset checks defined in `package.json`. The API submodule
+has its own checks; the parent dataset runner does not execute them.
 
 ## Check status
 

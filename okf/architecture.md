@@ -1,15 +1,17 @@
 ---
 type: Architecture
-description: The data repository is a placeholder with a README, a project site config and this bundle.
-tags: [data, layout, placeholder]
-generated: { by: claude-code, at: 2026-12-10 }
+title: Data repository architecture
+description: The data repository owns 24 open dataset folders, a project site, and an independent market-sentiment API submodule.
+tags: [data, layout, datasets, submodules]
+generated: { by: "omp/gemini-4-carbon", at: "2026-12-22T20:00:00Z" }
 ---
 
 # Architecture
 
-- The repository holds no source code, no package manifest and no data files.
-- Tracked files (checked 2026-12-10): `README.md`, `AGENTS.md`, `.gitignore`,
-  `site/site.config.json`, `.github/workflows/site.yml` and this `okf/` bundle.
+- `datasets/` holds 24 open dataset folders with schemas, records or pilot fixtures,
+  and tests. The README describes each folder's coverage; many contain placeholder
+  records, and RBI policy rates has only a schema.
+- `package.json` defines `npm test` through `scripts/test-all.cjs`.
 - `apis/fear-greed-index-api/` (added 2026-12-10): Git submodule of
   `chirag127/fear-greed-index-api`, a live static JSON API for market
   sentiment that collects hourly and serves from
@@ -21,8 +23,6 @@ generated: { by: claude-code, at: 2026-12-10 }
   Cloudflare Pages project `data` at https://data-esg.pages.dev.
 - `.gitignore` ignores the site build output (`site/dist/`) and `.wrangler/`.
 - Remote: `https://github.com/chirag127/data`. It is public.
-- Purpose is not stated beyond "a future data store". [GUESS] The name
-  suggests a store for lists or datasets.
 - `datasets/india-parliament-api/`: Indian Parliamentary Constituencies scaffold (one placeholder record), moved from the archived `chirag127/india-parliament-api` on 2026-12-10. Its GitHub Pages URL is retired.
 - `datasets/tds-rates/`: merged 2026-12-10 from `chirag127/tds-rates-api`
   (archived scaffold, one placeholder record, CC-BY-4.0). Test:
