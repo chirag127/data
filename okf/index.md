@@ -13,8 +13,12 @@ or pilot fixtures, not complete reference datasets. The independent
 - Keep this index lean; link focused notes for verified facts, decisions, gotchas, and reproducible checks.
 - Keep source context and uncertainty with each note; never store secrets or full transcripts.
 - Preserve existing notes and link historical documentation rather than moving or deleting it.
-- Auto-memory should contain only short pointers to this index and active context.
+- OKF is the durable knowledge store; automatic memory stays off.
 - Shared workspace guidance and cross-repository navigation live in the parent workspace OKF index.
+
+## Child bundle
+
+* [Fear and Greed Index API](../apis/fear-greed-index-api/okf/index.md) - Repository-local knowledge for the fear-greed-index-api static JSON API.
 
 ## Topics
 

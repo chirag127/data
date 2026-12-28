@@ -75,7 +75,11 @@ workflow by hand. It needs the `CLOUDFLARE_API_TOKEN` and
 
 - The repo is public. Keep private details, local paths, work emails and
   secrets out of every commit.
-- Work on `main`. Commit with the GitHub noreply address.
+- Default branch is `main`; keep its history linear. Short-lived PR-topic
+  branches may prepare a PR before it is open. This permission does not authorize
+  automatic commits, pushes, worktrees, PR publication, or deployments. Do not
+  switch a shared checkout with unrelated work or another active owner.
+- Commit with the GitHub noreply address.
 - When data is added, update `site/site.config.json` (stats and the `legal`
   block) and the OKF notes in the same change.
 - Keep knowledge in `okf/`. Do not create `CLAUDE.md` or `log.md`.
