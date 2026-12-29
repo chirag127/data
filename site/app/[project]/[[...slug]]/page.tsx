@@ -1,4 +1,4 @@
-import { JsonLd } from '@chirag127/seo';
+import { JsonLd } from '@chirag127/oriz-seo';
 import { Card, Cards } from 'fumadocs-ui/components/card';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -44,12 +44,12 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
   const toc = tocOf(page.markdown);
   const crumbs =
     page.kind === 'overview'
-      ? [{ title: 'Home', href: '/' }, { title: 'All projects', href: '/projects/' }, { title: project.name }]
+      ? [{ label: 'Home', href: '/' }, { label: 'All projects', href: '/projects/' }, { label: project.name, href: page.href }]
       : [
-          { title: 'Home', href: '/' },
-          { title: 'All projects', href: '/projects/' },
-          { title: project.name, href: project.href },
-          { title: page.title },
+          { label: 'Home', href: '/' },
+          { label: 'All projects', href: '/projects/' },
+          { label: project.name, href: project.href },
+          { label: page.title, href: page.href },
         ];
 
   return (
@@ -58,7 +58,7 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
         data={[
           projectDatasetJsonLd(project, catalog),
           breadcrumbsJsonLd(
-            crumbs.map((crumb) => ({ name: crumb.title, url: crumb.href ?? page.href })),
+            crumbs.map((crumb) => ({ name: crumb.label, url: crumb.href ?? page.href })),
             catalog,
           ),
         ]}

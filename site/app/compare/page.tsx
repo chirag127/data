@@ -19,7 +19,7 @@ export default function ComparePage() {
   const catalog = loadSiteCatalog();
   return (
     <div className="flex flex-col gap-6">
-      <Breadcrumbs items={[{ title: 'Home', href: '/' }, { title: 'Compare projects' }]} />
+      <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Compare projects', href: '/compare/' }]} />
       <article data-pagefind-body className="flex flex-col gap-4">
         <h1 className="text-3xl font-semibold tracking-tight">Compare projects</h1>
         <p className="text-muted-foreground">

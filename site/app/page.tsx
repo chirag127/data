@@ -1,4 +1,4 @@
-import { JsonLd } from '@chirag127/seo';
+import { JsonLd } from '@chirag127/oriz-seo';
 import { Card, Cards } from 'fumadocs-ui/components/card';
 import Link from 'next/link';
 import { ProjectFilter } from '@/components/project-filter';

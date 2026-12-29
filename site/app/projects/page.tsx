@@ -18,7 +18,7 @@ export default function ProjectsPage() {
   const catalog = loadSiteCatalog();
   return (
     <div className="flex flex-col gap-6">
-      <Breadcrumbs items={[{ title: 'Home', href: '/' }, { title: 'All projects' }]} />
+      <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'All projects', href: '/projects/' }]} />
       <article data-pagefind-body className="flex flex-col gap-6">
         <header className="flex flex-col gap-2">
           <h1 className="text-3xl font-semibold tracking-tight">All projects</h1>

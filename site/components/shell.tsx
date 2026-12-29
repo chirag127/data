@@ -1,6 +1,7 @@
 'use client';
 
-import { SiteShell as KitShell, type SiteFooterProps, type SiteNav } from '@chirag127/layout';
+import type { SidebarProps } from '@chirag127/oriz-core';
+import { OrizPageFrame, type OrizFooterProps } from '@chirag127/oriz-react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { type ReactNode, useMemo } from 'react';
@@ -13,25 +14,26 @@ export interface NavProject {
 
 interface ShellProps {
   readonly projects: readonly NavProject[];
-  readonly footer: Omit<SiteFooterProps, 'linkComponent'>;
+  readonly footer: Omit<OrizFooterProps, 'linkComponent'>;
   readonly brandName: string;
   readonly brandIcon: ReactNode;
   readonly children: ReactNode;
 }
 
 /** Builds the sidebar: site pages first, then one collapsible group per project (the active one opens). */
-export function buildNav(projects: readonly NavProject[]): SiteNav {
+export function buildNav(projects: readonly NavProject[]): SidebarProps {
   return {
     label: 'Datasets',
     items: [
-      { title: 'Home', href: '/' },
-      { title: 'All projects', href: '/projects/', badge: String(projects.length) },
-      { title: 'Compare projects', href: '/compare/' },
-      { title: 'Changelog', href: '/changelog/' },
+      { label: 'Home', href: '/' },
+      { label: `All projects (${projects.length})`, href: '/projects/' },
+      { label: 'Compare projects', href: '/compare/' },
+      { label: 'Changelog', href: '/changelog/' },
     ],
     groups: projects.map((project) => ({
-      title: project.name,
-      items: project.pages.map((page) => ({ title: page.title, href: page.href })),
+      label: project.name,
+      collapsible: true,
+      items: project.pages.map((page) => ({ label: page.title, href: page.href })),
     })),
   };
 }
@@ -41,16 +43,19 @@ export function Shell({ projects, footer, brandName, brandIcon, children }: Shel
   const pathname = usePathname() ?? '/';
   const nav = useMemo(() => buildNav(projects), [projects]);
   return (
-    <KitShell
-      brand={{ name: brandName, href: '/', icon: brandIcon }}
-      nav={nav}
+    <OrizPageFrame
+      header={{
+        name: brandName,
+        homeHref: '/',
+        brandIcon,
+        search: { bundlePath: '/pagefind/', placeholder: 'Search datasets and pages...' },
+      }}
+      sidebar={nav}
       currentPath={pathname}
       linkComponent={Link}
       footer={footer}
-      search={{ placeholder: 'Search datasets and pages...' }}
-      mainClassName="block"
     >
       {children}
-    </KitShell>
+    </OrizPageFrame>
   );
 }

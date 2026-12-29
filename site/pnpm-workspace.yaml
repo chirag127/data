@@ -10,3 +10,11 @@ minimumReleaseAgeExclude:
   - fumadocs-core@16.20.4
   - fumadocs-mdx@16.1.1
   - fumadocs-ui@16.20.4
+overrides:
+  "@chirag127/oriz-browser": "file:./vendor/chirag127-oriz-browser-0.1.0.tgz"
+  "@chirag127/oriz-core": "file:./vendor/chirag127-oriz-core-0.1.0.tgz"
+  "@chirag127/oriz-react": "file:./vendor/chirag127-oriz-react-0.1.0.tgz"
+  "@chirag127/oriz-search": "file:./vendor/chirag127-oriz-search-0.1.0.tgz"
+  "@chirag127/oriz-theme": "file:./vendor/chirag127-oriz-theme-0.1.0.tgz"
+  "@chirag127/oriz-ui": "file:./vendor/chirag127-oriz-ui-0.1.0.tgz"
+  "@chirag127/oriz-seo": "file:./vendor/chirag127-oriz-seo-0.2.0.tgz"

@@ -22,7 +22,7 @@ export default function ChangelogPage() {
   const shown = entries.slice(0, LIMIT);
   return (
     <div className="flex flex-col gap-6">
-      <Breadcrumbs items={[{ title: 'Home', href: '/' }, { title: 'Changelog' }]} />
+      <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Changelog', href: '/changelog/' }]} />
       <article data-pagefind-body className="flex flex-col gap-4">
         <h1 className="text-3xl font-semibold tracking-tight">Changelog</h1>
         {entries.length === 0 ? (

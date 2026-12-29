@@ -1,4 +1,4 @@
-import { themeInitScript } from '@chirag127/layout';
+import { themeInitScript } from '@chirag127/oriz-browser';
 import { RootProvider } from 'fumadocs-ui/provider/next';
 import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
@@ -11,8 +11,8 @@ export const metadata: Metadata = pageMetadata({});
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#ffffff' },
-    { media: '(prefers-color-scheme: dark)', color: '#0a0a0a' },
+    { media: '(prefers-color-scheme: light)', color: '#f7f5f0' },
+    { media: '(prefers-color-scheme: dark)', color: '#111820' },
   ],
   colorScheme: 'light dark',
 };
@@ -48,23 +48,23 @@ export default function RootLayout({ children }: { readonly children: ReactNode 
             brandName={catalog.config.site.title}
             brandIcon={BRAND_ICON}
             footer={{
-              brandName: catalog.config.site.title,
-              tagline: catalog.config.site.description,
+              name: catalog.config.site.title,
+              blurb: catalog.config.site.description,
               columns: [
                 {
                   title: 'Site',
                   items: [
-                    { title: 'All projects', href: '/projects/' },
-                    { title: 'Compare projects', href: '/compare/' },
-                    { title: 'Changelog', href: '/changelog/' },
+                    { label: 'All projects', href: '/projects/' },
+                    { label: 'Compare projects', href: '/compare/' },
+                    { label: 'Changelog', href: '/changelog/' },
                   ],
                 },
                 {
                   title: 'More',
                   items: [
-                    { title: 'Source code (MIT)', href: repoUrl },
-                    { title: 'Report a problem', href: `${repoUrl}/issues` },
-                    { title: 'Oriz home', href: 'https://oriz.in/' },
+                    { label: 'Source code (MIT)', href: repoUrl },
+                    { label: 'Report a problem', href: `${repoUrl}/issues` },
+                    { label: 'Oriz home', href: 'https://oriz.in/' },
                   ],
                 },
               ],

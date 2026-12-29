@@ -1,6 +1,6 @@
-@import "tailwindcss";
-/* oriz-kit neutral shadcn theme: tokens, dark variant, base styles, and a @source for the shell components. */
-@import "@chirag127/layout/theme.css";
+@import "@chirag127/oriz-theme/globals.css";
+@import "@chirag127/oriz-theme/shell.css";
+@import "@chirag127/oriz-react/sources.css";
 /* Fumadocs takes its colors from the shadcn tokens above, then adds its component styles and `prose`. */
 @import "fumadocs-ui/css/shadcn.css";
 @import "fumadocs-ui/css/preset.css";

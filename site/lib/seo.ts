@@ -7,7 +7,7 @@ import {
   type JsonLdObject,
   type SiteConfig as SeoSiteConfig,
   webSiteJsonLd,
-} from '@chirag127/seo';
+} from '@chirag127/oriz-seo';
 import type { Metadata } from 'next';
 import { loadSiteCatalog } from './content';
 import type { PreparedProject, SiteCatalog } from './types';
