@@ -2,7 +2,7 @@
 const fs = require('fs');
 const path = require('path');
 const data = JSON.parse(fs.readFileSync(path.join(__dirname, '../api/v1/data.json'), 'utf8'));
-const index = { byId: {} };
+const index = { byId: {}, searchableFields: [] };
 for (const item of data) {
   const id = item.id || item.code || item.slug || item.name?.replace(/\s+/g, '-').toLowerCase();
   if (id) index.byId[id] = item;
